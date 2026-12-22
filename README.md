@@ -2,9 +2,7 @@
 
 # Leonida Motels
 
-Long day? Get a room. This mod lets you rent motel rooms all over Leonida, with 13 to choose from at four different motels.
-
-Pay at the door, sleep it off, change your outfit and head back out.
+This mod makes 13 motel rooms at four motels rentable. Most of them are locked, boarded up or only used in a mission, so the mod unlocks the doors, adds a rent prompt to each room and gets the bed and wardrobe inside working.
 
 [**Download**](https://github.com/sjackp/leonida-motels/releases/latest) · [Install](#install) · [Changelog](CHANGELOG.md) · [Report a problem](#report-a-problem) · [Discord](https://discord.gg/H2VmPuv2kh) · [Fluxer](https://fluxer.gg/Z0qk4uIE)
 
@@ -13,6 +11,16 @@ Pay at the door, sleep it off, change your outfit and head back out.
 <!-- photos -->
 ![The Starlet Motel sign at dusk](images/starlet-dusk.jpg)
 <!-- /photos -->
+
+## What this mod does
+- **Adds paid rooms.** Each door gets a **Rent Room** prompt with a price. The money comes out of your pocket cash, or out of BuckMe if you’re not carrying enough.
+- **Restores the Starlet Motel.** It removes the boards, turns the outside lights back on, cleans up the reception and opens 8 rooms.
+- **Unlocks the 3 Sweetbay Inn rooms from the Halifax mission.** Normally you can only get into them during that mission.
+- **Opens a room at the Big Day Motel and one at the Easy Inn.**
+- **Uses the game’s own sleep scene.** You lie down, pick a wake-up time, the clock moves forward and your character wakes up rested.
+- **Uses the game’s own wardrobe.** You get the same menu and clothes as at a safehouse.
+- **Locks the room after 24 game hours,** but only once you’ve left it. Closing the game also ends your stay.
+- **Adds a map icon for each motel.**
 
 ## What you need
 
@@ -38,8 +46,6 @@ Each motel has a **Motel** icon on the map.
 | Big Day Motel | 105 | $140 |
 | Sweetbay Inn | 105, 111, 115 | $350 |
 
-The Sweetbay Inn rooms are normally only open during the Halifax mission.
-
 <!-- photos -->
 ![The four motels by day: Starlet Motel, Sweetbay Inn, Easy Inn and Big Day Motel](images/grid-day.jpg)
 <!-- /photos -->
@@ -48,7 +54,7 @@ The Sweetbay Inn rooms are normally only open during the Halifax mission.
 
 **Rent.** Walk up to a room’s door and choose **Rent Room**. The prompt shows the price. You pay with your pocket cash. If you’re not carrying enough, the whole price comes out of BuckMe instead.
 
-**Sleep.** Lie down on the bed, choose **Sleep** and pick when to wake up. The game may stutter for a moment as the sleep scene loads.
+**Sleep.** Lie down on the bed, choose **Sleep** and pick when to wake up.
 
 **Change clothes.** Every room has a working wardrobe.
 
@@ -58,11 +64,9 @@ The room is yours for 24 game hours. When your time is up, it locks after you’
 ![Rooms at the Sweetbay Inn and the Starlet Motel](images/grid-rooms.jpg)
 <!-- /photos -->
 
-## The Starlet is open again
+## Room 06 at the Starlet
 
-The mod takes the boards off the Starlet Motel, turns its outside lights on and cleans up the reception. If you still own room 06 as a safehouse, that room isn’t for rent.
-
-Want room 06 back as a safehouse? Add [Checking Out](https://github.com/sjackp/checking-out). The two mods work together.
+If room 06 is still your safehouse, it stays yours and isn’t for rent. Want it back as a safehouse? Add [Checking Out](https://github.com/sjackp/checking-out). The two mods work together.
 
 ## Settings
 
@@ -79,7 +83,14 @@ The first launch creates `Motels.ini` in your mods folder. Open it in Notepad. C
 | `Icons` | `1` | `0` hides the motel icons on the map |
 | `Restore` | `1` | `0` leaves the Starlet boarded up |
 
-Want Jason and Lucia to share the bed? Set `Together=1` in `Motels.ini`. Both of them need to be in the room, and you may see a small animation glitch as they fall asleep.
+Want Jason and Lucia to share the bed? Set `Together=1` in `Motels.ini`. Both of them need to be in the room.
+
+## Known issues
+
+- The Sweetbay Inn rooms are dark at night.
+- Showers don’t work.
+- TVs don’t work.
+- You may see some clipping.
 
 ## If something is wrong
 
