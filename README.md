@@ -91,6 +91,7 @@ Want Jason and Lucia to share the bed? Set `Together=1` in `Motels.ini`. Both of
 - Showers don’t work.
 - TVs don’t work.
 - You may see some clipping.
+- Kerosene’s Wardrobe Anywhere won’t open while you’re inside a motel room. It works everywhere else.
 
 ## If something is wrong
 

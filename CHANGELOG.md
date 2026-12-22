@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.7.3
+
+- Fixed a conflict with ViceHook and with Kerosene’s Wardrobe Anywhere. Motels now only hooks the game’s script function while you’re in a motel room, and puts the original code back when you leave.
+- Fixed the motel wardrobe prompt not showing up if you’d used Wardrobe Anywhere first.
+
+**Known issue:** Wardrobe Anywhere won’t open while you’re inside a motel room.
+
+**Tested on:** Vodka 0.9.0, on its own and with ViceHook 0.29.2 and Kerosene 0.14.5-alpha.
+
 ## v0.7.2
 
 First release. Makes 13 motel rooms at four motels rentable, with a working bed and wardrobe in each. Also restores the boarded-up Starlet Motel and unlocks the 3 Sweetbay Inn rooms from the Halifax mission.
