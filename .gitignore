@@ -1,0 +1,10 @@
+# This mod is closed source. Only documents and photos belong here.
+*
+!.gitignore
+!README.md
+!CHANGELOG.md
+!LICENSE
+!images/
+!images/*.jpg
+!licenses/
+!licenses/*
