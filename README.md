@@ -4,7 +4,7 @@
 
 This mod makes 13 motel rooms at four motels rentable. Most of them are locked, boarded up or only used in a mission, so the mod unlocks the doors, adds a rent prompt to each room and gets the bed and wardrobe inside working.
 
-[**Download**](https://github.com/sjackp/leonida-motels/releases/latest) · [Install](#install) · [Changelog](CHANGELOG.md) · [Report a problem](#report-a-problem) · [Discord](https://discord.gg/H2VmPuv2kh) · [Fluxer](https://fluxer.gg/Z0qk4uIE)
+[**Download**](https://github.com/sjackp/leonida-motels/releases/latest) · [Install](#install) · [Changelog](CHANGELOG.md) · [Report a problem](#report-a-problem) · [Discord](https://discord.gg/uFNfZY4MCX) · [Fluxer](https://fluxer.gg/YsZkVK3l)
 
 </div>
 
@@ -109,7 +109,7 @@ I tested it on Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2. Other
 
 ## Report a problem
 
-Post in **#feedback** on [Discord](https://discord.gg/H2VmPuv2kh) or [Fluxer](https://fluxer.gg/Z0qk4uIE). Say which room you were in, who you were playing and what happened, and attach `Motels.log` from your mods folder.
+Post in **#feedback** on [Discord](https://discord.gg/uFNfZY4MCX) or [Fluxer](https://fluxer.gg/YsZkVK3l). Say which room you were in, who you were playing and what happened, and attach `Motels.log` from your mods folder.
 
 ## More photos
 
@@ -126,7 +126,7 @@ Post in **#feedback** on [Discord](https://discord.gg/H2VmPuv2kh) or [Fluxer](ht
 
 ## Source code
 
-The source isn't public. If you're a modder and want to use something from this mod, ask me on Discord (https://discord.gg/H2VmPuv2kh). I'm usually happy to help if you credit and link the mod.
+The source isn't public. If you're a modder and want to use something from this mod, ask me on Discord (https://discord.gg/uFNfZY4MCX). I'm usually happy to help if you credit and link the mod.
 
 ## Credits
 
