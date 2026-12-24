@@ -17,8 +17,10 @@ This mod makes 13 motel rooms at four motels rentable. Most of them are locked, 
 - **Restores the Starlet Motel.** It removes the boards, turns the outside lights back on, cleans up the reception and opens 8 rooms.
 - **Unlocks the 3 Sweetbay Inn rooms from the Halifax mission.** Normally you can only get into them during that mission.
 - **Opens a room at the Big Day Motel and one at the Easy Inn.**
-- **Uses the game’s own sleep scene.** You lie down, pick a wake-up time, the clock moves forward and your character wakes up rested.
+- **Uses the game’s own sleep scene.** You lie down, pick a wake-up time, the clock moves forward and your character wakes up rested, with a stamina buff.
+- **Lets you use your phone in bed.** Lie down and choose **Phone**.
 - **Uses the game’s own wardrobe.** You get the same menu and clothes as at a safehouse.
+- **Keeps strangers out.** Nobody else walks into your room while you’re renting it.
 - **Locks the room after 24 game hours,** but only once you’ve left it. Closing the game also ends your stay.
 - **Adds a map icon for each motel.**
 
@@ -30,10 +32,16 @@ You don’t need ViceHook or VISE.
 
 ## Install
 
-1. In Vodka, turn on **Native mods**, then click **Open folder** next to **Mods folder**.
+1. Open your mods folder:
+   - **Vodka:** turn on **Native mods**, then click **Open folder** next to **Mods folder**.
+   - **larp-more-better and LarpCity:** open the `mods` folder next to the `bin` folder.
 2. Close the game if it’s running.
 3. Unzip the download and copy `Motels.dll` into that folder.
 4. Start the game and load your save.
+
+Using ViceHook or VISE? The steps are the same. `Motels.dll` still goes in your mods folder, and there are no icons or other files to copy.
+
+**Updating from an older version?** Close the game and replace `Motels.dll`. Keep `Motels.ini`, which holds your settings.
 
 ## Pick a motel
 
@@ -55,6 +63,8 @@ Each motel has a **Motel** icon on the map.
 **Rent.** Walk up to a room’s door and choose **Rent Room**. The prompt shows the price. You pay with your pocket cash. If you’re not carrying enough, the whole price comes out of BuckMe instead.
 
 **Sleep.** Lie down on the bed, choose **Sleep** and pick when to wake up.
+
+**Use your phone.** Choose **Phone** while you’re lying down. Put the phone away to get back to the bed menu.
 
 **Change clothes.** Every room has a working wardrobe.
 
@@ -79,11 +89,19 @@ The first launch creates `Motels.ini` in your mods folder. Open it in Notepad. C
 | `BigDay` | `140` | Price at the Big Day Motel |
 | `Capri` | `350` | Price at the Sweetbay Inn |
 | `Hours` | `24` | Game hours before your room locks, from 1 to 720. `0` means never |
-| `Together` | `0` | `1` lets Jason and Lucia share the bed |
+| `Together` | `0` | `1` lets Lucia get into bed too when you play Jason |
 | `Icons` | `1` | `0` hides the motel icons on the map |
 | `Restore` | `1` | `0` leaves the Starlet boarded up |
+| `Tidy` | `1` | `0` leaves the Easy Inn room dirty, the way the game has it |
 
-Want Jason and Lucia to share the bed? Set `Together=1` in `Motels.ini`. Both of them need to be in the room.
+Updating from 0.7.3 or older? `Tidy` is already on, but it isn’t in your `Motels.ini` yet. To turn it off, add these two lines at the end of the file:
+
+```ini
+[Gellhorn]
+Tidy=0
+```
+
+Want Jason and Lucia to share the bed? Set `Together=1` in `Motels.ini`. It works when you play Jason and Lucia is in the room. When you play Lucia, she sleeps alone.
 
 ## Known issues
 
@@ -130,4 +148,4 @@ The source isn't public. If you're a modder and want to use something from this 
 
 ## Credits
 
-Includes adapted [ViceHook](https://github.com/0x000NULL/vicehook) code by Ethan Aldrich, [MinHook](https://github.com/TsudaKageyu/minhook) by Tsuda Kageyu, and native declarations based on the GTA VI NativeDB. Their licenses are in the `licenses` folder. This is an independent mod with no affiliation with Rockstar Games.
+Includes adapted [ViceHook](https://github.com/0x000NULL/vicehook) code by Ethan Aldrich, [MinHook](https://github.com/TsudaKageyu/minhook) by Tsuda Kageyu, and native declarations based on the GTA VI NativeDB. Their licenses are in the `licenses` folder. This is an independent mod with no affiliation with the makers of GTA VI.
