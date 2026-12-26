@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.8.1
+
+**Fixed**
+- When Jason and Lucia are both in the room, both of them now wake up rested. Before, only the one you were playing did.
+- Picking a wake-up time in the current hour made you sleep for almost a whole day.
+- A night’s sleep could fail to count if the clock had been set back since the last one.
+
+**To update:** Close the game and replace `Motels.dll`. Keep `Motels.ini`, which holds your settings.
+
+**Tested on:** Vodka 0.9.0 and larp-more-better 0.8.1.
+
 ## v0.8.0
 
 **New**

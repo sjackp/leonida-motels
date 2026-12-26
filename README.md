@@ -17,7 +17,7 @@ This mod makes 13 motel rooms at four motels rentable. Most of them are locked, 
 - **Restores the Starlet Motel.** It removes the boards, turns the outside lights back on, cleans up the reception and opens 8 rooms.
 - **Unlocks the 3 Sweetbay Inn rooms from the Halifax mission.** Normally you can only get into them during that mission.
 - **Opens a room at the Big Day Motel and one at the Easy Inn.**
-- **Uses the game’s own sleep scene.** You lie down, pick a wake-up time, the clock moves forward and your character wakes up rested, with a stamina buff.
+- **Uses the game’s own sleep scene.** You lie down, pick a wake-up time, the clock moves forward and your character wakes up rested, with a stamina buff. If Jason and Lucia are both in the room, both wake up rested.
 - **Lets you use your phone in bed.** Lie down and choose **Phone**.
 - **Uses the game’s own wardrobe.** You get the same menu and clothes as at a safehouse.
 - **Keeps strangers out.** Nobody else walks into your room while you’re renting it.
@@ -123,7 +123,7 @@ Close the game and delete `Motels.dll`, `Motels.ini` and `Motels.log` from your 
 
 ## Tested on
 
-I tested it on Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2. Other launchers haven’t been tested. If you try one, tell us how it goes.
+I tested it on Vodka 0.9.0 and larp-more-better 0.8.1. Other launchers haven’t been tested. If you try one, tell us how it goes.
 
 ## Report a problem
 
