@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.8.2
+
+**Fixed**
+- Fixed the mod not starting on larp-more-better 0.9.
+
+**To update:** Close the game and replace `Motels.dll`. Keep `Motels.ini`, which holds your settings.
+
 ## v0.8.1
 
 **Fixed**
