@@ -6,6 +6,8 @@ This mod makes 13 motel rooms at four motels rentable. Most of them are locked, 
 
 [**Download**](https://github.com/sjackp/leonida-motels/releases/latest) · [Install](#install) · [Changelog](CHANGELOG.md) · [Report a problem](#report-a-problem) · [Discord](https://discord.gg/uFNfZY4MCX) · [Fluxer](https://fluxer.gg/YsZkVK3l)
 
+On Linux with PengVIn? Get the PengVIn build from the [Releases page](https://github.com/sjackp/leonida-motels/releases/tag/pengvin-v0.8.1).
+
 </div>
 
 <!-- photos -->
