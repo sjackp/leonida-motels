@@ -2,7 +2,7 @@
 
 # Leonida Motels
 
-This mod makes 13 motel rooms at four motels rentable. Most of them are locked, boarded up or only used in a mission, so the mod unlocks the doors, adds a rent prompt to each room and gets the bed and wardrobe inside working.
+This mod makes 14 motel rooms at five motels rentable. Most of them are locked, boarded up or only used in a mission, so the mod unlocks the doors, adds a rent prompt to each room and gets the bed and wardrobe inside working.
 
 [**Download**](https://github.com/sjackp/leonida-motels/releases/latest) · [Install](#install) · [Changelog](CHANGELOG.md) · [Report a problem](#report-a-problem) · [Discord](https://discord.gg/uFNfZY4MCX) · [Fluxer](https://fluxer.gg/YsZkVK3l)
 
@@ -24,7 +24,8 @@ On Linux with PengVIn? Get the PengVIn build from the [Releases page](https://gi
 - **Uses the game’s own wardrobe.** You get the same menu and clothes as at a safehouse.
 - **Keeps strangers out.** Nobody else walks into your room while you’re renting it.
 - **Locks the room after 24 game hours,** but only once you’ve left it. Closing the game also ends your stay.
-- **Adds a map icon for each motel.**
+- **Marks each rentable door on the map.** Inside your rented room, the minimap shows the bed, wardrobe and any working fridge.
+- **Lets you grab food and drinks from working fridges.**
 
 ## What you need
 
@@ -47,17 +48,18 @@ Using ViceHook or VISE? The steps are the same. `Motels.dll` still goes in your 
 
 ## Pick a motel
 
-Each motel has a **Motel** icon on the map.
+Each rentable room has its own map icon at the door.
 
 | Motel | Rooms | Price |
 | --- | --- | --- |
 | Easy Inn | one room | $60 |
 | Starlet Motel | 03, 05, 06, 07, 09, 11, 13, 14 | $95 |
 | Big Day Motel | 105 | $140 |
+| Snoozing Manatee | one room | $150 |
 | Sweetbay Inn | 105, 111, 115 | $350 |
 
 <!-- photos -->
-![The four motels by day: Starlet Motel, Sweetbay Inn, Easy Inn and Big Day Motel](images/grid-day.jpg)
+![Four motels by day: Starlet Motel, Sweetbay Inn, Easy Inn and Big Day Motel](images/grid-day.jpg)
 <!-- /photos -->
 
 ## Stay the night
@@ -89,6 +91,7 @@ The first launch creates `Motels.ini` in your mods folder. Open it in Notepad. C
 | `Gellhorn` | `60` | Price at the Easy Inn, from 0 to 10000. `0` is free |
 | `Starlet` | `95` | Price at the Starlet Motel |
 | `BigDay` | `140` | Price at the Big Day Motel |
+| `Manatee` | `150` | Price at Snoozing Manatee |
 | `Capri` | `350` | Price at the Sweetbay Inn |
 | `Hours` | `24` | Game hours before your room locks, from 1 to 720. `0` means never |
 | `Together` | `0` | `1` lets Lucia get into bed too when you play Jason |

@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.9.0
+
+**Added on Windows**
+- Rent a room at Snoozing Manatee for $150.
+- Find each rentable room on the map by its own door icon.
+- Grab food and drinks from working fridges in rented rooms.
+- See the bed, wardrobe and available fridge on the minimap inside your room.
+
 ## v0.8.2
 
 **Fixed**
